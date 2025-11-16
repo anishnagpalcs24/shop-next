@@ -1,0 +1,387 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNext - Your Modern Online Store</title>
+    <link rel="stylesheet" href="shopping.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+
+    <header class="header">
+        <div class="header-container">
+            <h1 class="logo">ShopNext</h1>
+            
+            <div class="search-bar">
+                <input type="search" id="search-input" placeholder="Search for products...">
+                <button id="search-btn" class="material-icons-outlined">search</button>
+            </div>
+            
+            <div class="header-controls">
+                <select id="category-filter">
+                    <option value="all">All Categories</option>
+                </select>
+                <select id="sort-by">
+                    <option value="default">Sort by: Default</option>
+                    <option value="price-asc">Price: Low to High</option>
+                    <option value="price-desc">Price: High to Low</option>
+                    <option value="rating-desc">Rating: High to Low</option>
+                </select>
+            </div>
+
+            <div class="header-actions">
+                <button id="login-btn" class="header-btn">
+                    <span class="material-icons-outlined">person</span>
+                    <span>Login</span>
+                </button>
+                <button id="reels-btn" class="header-btn">
+                    <span class="material-icons-outlined">movie</span>
+                    <span>Reels</span>
+                </button>
+                <button id="cart-btn" class="header-btn">
+                    <span class="material-icons-outlined">shopping_cart</span>
+                    <span>Cart</span>
+                    <span id="cart-count" class="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <section id="reels-section" class="reels-section hidden">
+        <h2>ShopNext Reels 🎥</h2>
+        <div class="reels-grid">
+            </div>
+    </section>
+
+    <main class="main-content">
+        <h2 class="section-title">Our Products</h2>
+
+        <div id="product-grid" class="product-grid">
+
+    <div class="product-card">
+        <img src="images/3rd.jpg" alt="3rd Product">
+        <h3>3rd Product</h3>
+        <p>₹1,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/16promax.jpg" alt="iPhone 16 Pro Max">
+        <h3>iPhone 16 Pro Max</h3>
+        <p>₹1,45,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/atomichabit.jpg" alt="Atomic Habits Book">
+        <h3>Atomic Habits</h3>
+        <p>₹399</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/canon.jpg" alt="Canon Camera">
+        <h3>Canon Camera</h3>
+        <p>₹54,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/dell.jpg" alt="Dell Laptop">
+        <h3>Dell Laptop</h3>
+        <p>₹59,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/levijean.jpg" alt="Levi Jeans">
+        <h3>Levi Jeans</h3>
+        <p>₹2,499</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/m4.jpg" alt="BMW M4">
+        <h3>BMW M4</h3>
+        <p>₹1,35,00,000</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/nikeshoe.jpg" alt="Nike Shoes">
+        <h3>Nike Shoes</h3>
+        <p>₹4,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/pofmoney.jpg" alt="Power of Money Book">
+        <h3>Power of Money</h3>
+        <p>₹299</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/ps5.jpg" alt="PlayStation 5">
+        <h3>PlayStation 5</h3>
+        <p>₹49,990</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/s24.jpg" alt="Samsung S24">
+        <h3>Samsung S24</h3>
+        <p>₹79,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/samwatch2.png" alt="Samsung Watch 2">
+        <h3>Samsung Watch 2</h3>
+        <p>₹14,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/shoeadidas.jpg" alt="Adidas Shoes">
+        <h3>Adidas Shoes</h3>
+        <p>₹3,499</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/sony.jpg" alt="Sony Headphones">
+        <h3>Sony Headphones</h3>
+        <p>₹9,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/sonycam.jpg" alt="Sony Camera">
+        <h3>Sony Camera</h3>
+        <p>₹64,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/tv.jpg" alt="Smart TV">
+        <h3>Smart TV</h3>
+        <p>₹29,999</p>
+    </div>
+
+    <div class="product-card">
+        <img src="images/ultra2.jpg" alt="Ultra 2 Watch">
+        <h3>Ultra 2 Watch</h3>
+        <p>₹19,999</p>
+    </div>
+
+</div>
+
+        
+        <div id="pagination-controls" class="pagination-controls hidden">
+            <button id="prev-page-btn" class="btn">Previous</button>
+            <span id="page-info">Page 1 of 1</span>
+            <button id="next-page-btn" class="btn">Next</button>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-links">
+                <a href="#">About Us</a>
+                <a href="#">Contact</a>
+                <a href="#">Careers</a>
+                <a href="#">Help</a>
+            </div>
+            <p>&copy; 2025 ShopNext. All rights reserved.</p>
+        </div>
+    </footer>
+
+
+    <div id="cart-drawer" class="drawer-overlay hidden">
+        <div class="drawer-content">
+            <div class="drawer-header">
+                <h3>Your Cart</h3>
+                <button id="cart-close-btn" class="drawer-close-btn">&times;</button>
+            </div>
+            <div id="cart-items" class="cart-items">
+                </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total Price:</span>
+                    <span id="cart-total-price">₹0</span>
+                </div>
+                <button id="checkout-btn" class="btn btn-secondary btn-full">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="product-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="modal-close-btn" class="modal-close-btn">&times;</button>
+            <div id="modal-body">
+                </div>
+        </div>
+    </div>
+
+    <div id="checkout-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="checkout-close-btn" class="modal-close-btn">&times;</button>
+            
+            <form id="checkout-form">
+                <h3>Checkout</h3>
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="address">Shipping Address</label>
+                    <textarea id="address" rows="3" required></textarea>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" required>
+                </div>
+                <button type="submit" class="btn btn-secondary btn-full">Place Order</button>
+            </form>
+
+            <div id="order-confirmation" class="order-confirmation hidden">
+                <div class="success-icon material-icons-outlined">check_circle</div>
+                <h4>Thank You!</h4>
+                <p>Your order has been placed successfully.</p>
+                <button id="back-to-shop-btn" class="btn btn-primary">Back to Shop</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="login-modal" class="modal-overlay hidden">
+        <div class="modal-content">
+            <button id="login-close-btn" class="modal-close-btn">&times;</button>
+            
+            <form id="login-form">
+                <h3>Login</h3>
+                <div class="form-group">
+                    <label for="login-email">Email</label>
+                    <input type="email" id="login-email" value="test@user.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="login-password">Password</label>
+                    <input type="password" id="login-password" value="123456" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Login</button>
+                <p class="form-text">New user? <a href="#" id="show-signup-link">Create an account</a></p>
+            </form>
+
+            <form id="signup-form" class="hidden">
+                <h3>Create Account</h3>
+                <div class="form-group">
+                    <label for="signup-name">Name</label>
+                    <input type="text" id="signup-name" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-email">Email</label>
+                    <input type="email" id="signup-email" required>
+                </div>
+                <div class="form-group">
+                    <label for="signup-password">Password</label>
+                    <input type="password" id="signup-password" required>
+                </div>
+                <button type="submit" class="btn btn-primary btn-full">Sign Up</button>
+                <p class="form-text">Already have an account? <a href="#" id="show-login-link">Login</a></p>
+            </form>
+        </div>
+    </div>
+    <script src="shopping.js"></script>
+</body>
+</html> -->
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShopNext - Your Modern Online Store</title>
+    <link rel="stylesheet" href="shopping.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons+Outlined" rel="stylesheet">
+</head>
+<body>
+
+<header class="header">
+    <div class="header-container">
+        <h1 class="logo">ShopNext</h1>
+
+        <div class="search-bar">
+            <input type="search" id="search-input" placeholder="Search for products...">
+            <button id="search-btn" class="material-icons-outlined">search</button>
+        </div>
+
+        <div class="header-controls">
+            <select id="category-filter">
+                <option value="all">All Categories</option>
+            </select>
+            <select id="sort-by">
+                <option value="default">Sort by: Default</option>
+                <option value="price-asc">Price: Low to High</option>
+                <option value="price-desc">Price: High to Low</option>
+                <option value="rating-desc">Rating: High to Low</option>
+            </select>
+        </div>
+
+        <div class="header-actions">
+            <button id="login-btn" class="header-btn">
+                <span class="material-icons-outlined">person</span>
+                <span>Login</span>
+            </button>
+            <button id="reels-btn" class="header-btn">
+                <span class="material-icons-outlined">movie</span>
+                <span>Reels</span>
+            </button>
+            <button id="cart-btn" class="header-btn">
+                <span class="material-icons-outlined">shopping_cart</span>
+                <span>Cart</span>
+                <span id="cart-count" class="cart-count">0</span>
+            </button>
+        </div>
+    </div>
+</header>
+
+<section id="reels-section" class="reels-section hidden">
+    <h2>ShopNext Reels 🎥</h2>
+    <div class="reels-grid"></div>
+</section>
+
+<main class="main-content">
+    <h2 class="section-title">Our Products</h2>
+
+    <!-- PRODUCT GRID (EMPTY — JS WILL FILL) -->
+    <div id="product-grid" class="product-grid"></div>
+
+    <div id="pagination-controls" class="pagination-controls hidden">
+        <button id="prev-page-btn" class="btn">Previous</button>
+        <span id="page-info">Page 1 of 1</span>
+        <button id="next-page-btn" class="btn">Next</button>
+    </div>
+</main>
+
+<footer class="footer">
+    <div class="footer-container">
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Careers</a>
+            <a href="#">Help</a>
+        </div>
+        <p>&copy; 2025 ShopNext. All rights reserved.</p>
+    </div>
+</footer>
+
+<div id="cart-drawer" class="drawer-overlay hidden">
+    <div class="drawer-content">
+        <div class="drawer-header">
+            <h3>Your Cart</h3>
+            <button id="cart-close-btn" class="drawer-close-btn">&times;</button>
+        </div>
+        <div id="cart-items" class="cart-items"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total Price:</span>
+                <span id="cart-total-price">₹0</span>
+            </div>
+            <button id="checkout-btn" class="btn btn-secondary btn-full">Proceed to Checkout</button>
+        </div>
+    </div>
+</div>
+
+<script src="shopping.js"></script>
+</body>
+</html>

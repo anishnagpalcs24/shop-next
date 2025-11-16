@@ -1,0 +1,172 @@
+[
+  {
+    "id": "p1",
+    "name": "iPhone 16 Pro Max",
+    "price": 145999,
+    "category": "Mobiles",
+    "rating": 4.9,
+    "reviews": 1200,
+    "image": "/images/16promax.jpg",
+    "description": "Latest iPhone 16 Pro Max"
+  },
+  {
+    "id": "p2",
+    "name": "PlayStation 5",
+    "price": 49990,
+    "category": "Gaming",
+    "rating": 4.8,
+    "reviews": 5400,
+    "image": "/images/ps5.jpg",
+    "description": "Sony PlayStation 5"
+  },
+  {
+    "id": "p3",
+    "name": "Dell Laptop",
+    "price": 59999,
+    "category": "Laptops",
+    "rating": 4.6,
+    "reviews": 800,
+    "image": "/images/dell.jpg",
+    "description": "Dell Inspiron series"
+  },
+  {
+    "id": "p4",
+    "name": "Samsung S24",
+    "price": 79999,
+    "category": "Mobiles",
+    "rating": 4.7,
+    "reviews": 2100,
+    "image": "/images/s24.jpg",
+    "description": "Samsung Galaxy S24"
+  },
+  {
+    "id": "p5",
+    "name": "Sony Headphones",
+    "price": 9999,
+    "category": "Headphones",
+    "rating": 4.5,
+    "reviews": 400,
+    "image": "/images/sony.jpg",
+    "description": "Noise cancelling headphones"
+  },
+  {
+    "id": "p6",
+    "name": "Nike Shoes",
+    "price": 4999,
+    "category": "Clothing",
+    "rating": 4.3,
+    "reviews": 900,
+    "image": "/images/nikeshoe.jpg",
+    "description": "Comfortable running shoes"
+  },
+  {
+    "id": "p7",
+    "name": "Adidas Shoes",
+    "price": 3499,
+    "category": "Clothing",
+    "rating": 4.2,
+    "reviews": 500,
+    "image": "/images/shoeadidas.jpg",
+    "description": "Adidas casuals"
+  },
+  {
+    "id": "p8",
+    "name": "Canon Camera",
+    "price": 54999,
+    "category": "Cameras",
+    "rating": 4.4,
+    "reviews": 300,
+    "image": "/images/canon.jpg",
+    "description": "Canon DSLR"
+  },
+  {
+    "id": "p9",
+    "name": "Sony Camera",
+    "price": 64999,
+    "category": "Cameras",
+    "rating": 4.6,
+    "reviews": 320,
+    "image": "/images/sonycam.jpg",
+    "description": "Sony mirrorless"
+  },
+  {
+    "id": "p10",
+    "name": "Smart TV",
+    "price": 29999,
+    "category": "Electronics",
+    "rating": 4.4,
+    "reviews": 600,
+    "image": "/images/tv.jpg",
+    "description": "4K Smart TV"
+  },
+  {
+    "id": "p11",
+    "name": "Levi Jeans",
+    "price": 2499,
+    "category": "Clothing",
+    "rating": 4.1,
+    "reviews": 210,
+    "image": "/images/levijean.jpg",
+    "description": "Levi regular fit"
+  },
+  {
+    "id": "p12",
+    "name": "BMW M4",
+    "price": 13500000,
+    "category": "Automotive",
+    "rating": 4.9,
+    "reviews": 50,
+    "image": "/images/m4.jpg",
+    "description": "BMW M4"
+  },
+  {
+    "id": "p13",
+    "name": "Atomic Habits",
+    "price": 399,
+    "category": "Books",
+    "rating": 4.8,
+    "reviews": 12000,
+    "image": "/images/atomichabit.jpg",
+    "description": "By James Clear"
+  },
+  {
+    "id": "p14",
+    "name": "Power of Money",
+    "price": 299,
+    "category": "Books",
+    "rating": 4,
+    "reviews": 120,
+    "image": "/images/pofmoney.jpg",
+    "description": "Finance book"
+  },
+  {
+    "id": "p15",
+    "name": "Samsung Watch 2",
+    "price": 14999,
+    "category": "Watches",
+    "rating": 4.3,
+    "reviews": 400,
+    "image": "/images/samwatch2.png",
+    "description": "Samsung smartwatch"
+  },
+  {
+    "id": "p16",
+    "name": "Ultra 2 Watch",
+    "price": 19999,
+    "category": "Watches",
+    "rating": 4.5,
+    "reviews": 520,
+    "image": "/images/ultra2.jpg",
+    "description": "Ultra series watch"
+  },
+  {
+    "id": "p17",
+    "name": "16GB USB Drive",
+    "price": 399,
+    "category": "Electronics",
+    "rating": 4,
+    "reviews": 80,
+    "image": "/images/usb16.jpg",
+    "description": "USB 3.0"
+  }
+]
